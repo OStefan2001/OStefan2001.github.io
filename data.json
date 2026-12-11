@@ -1,0 +1,429 @@
+{
+    "name": "Olaru Stefan",
+    "title": {
+        "en": "PHP Developer",
+        "ro": "Programator PHP"
+    },
+    "contact": {
+        "email": "olarustefi1234@gmail.com",
+        "phone": "+40 770 279 939",
+        "location": {
+            "en": "Oradea, Bihor, Romania",
+            "ro": "Oradea, Bihor, Romania"
+        },
+        "github": "OStefan2001",
+        "linkedin": "https://www.linkedin.com/in/stefan-olaru-421971296"
+    },
+    "summary": {
+        "en": "PHP Developer with hands-on experience in web development since 2023, specialized in building e-commerce platforms and custom web applications with Dotkernel, Laravel, Symfony and CodeIgniter 4. I write object-oriented code following SOLID principles and clean-code best practices, with a focus on performance, maintainability and measurable business results. Bachelor of Engineering in Information Technology, University of Oradea. Currently working with two Romanian companies on multiple IT projects, available for both B2B contracts and full-time employment.",
+        "ro": "Programator PHP cu experienta practica in dezvoltare web din 2023, specializat in platforme e-commerce si aplicatii web personalizate construite cu Dotkernel, Laravel, Symfony si CodeIgniter 4. Scriu cod orientat pe obiecte, respectand principiile SOLID si bunele practici de clean code, cu accent pe performanta, mentenabilitate si rezultate de business masurabile. Inginer licentiat in Tehnologia Informatiei, Universitatea din Oradea. In prezent colaborez cu doua companii din Romania pe mai multe proiecte IT si sunt disponibil atat pentru colaborare B2B, cat si pentru angajare full-time."
+    },
+    "highlights": [
+        {
+            "value": "PHP",
+            "label": {
+                "en": "OOP & SOLID with Dotkernel, Laravel, Symfony and CodeIgniter 4",
+                "ro": "OOP si SOLID cu Dotkernel, Laravel, Symfony si CodeIgniter 4"
+            }
+        },
+        {
+            "value": {
+                "en": "Web Development",
+                "ro": "Dezvoltare Web"
+            },
+            "label": {
+                "en": "E-commerce platforms, admin dashboards and React interfaces",
+                "ro": "Platforme e-commerce, panouri de administrare si interfete React"
+            }
+        },
+        {
+            "value": {
+                "en": "SEO Optimization",
+                "ro": "Optimizare SEO"
+            },
+            "label": {
+                "en": "Organic traffic growth, technical SEO and higher domain authority, with zero ad spend",
+                "ro": "Crestere trafic organic, SEO tehnic si autoritate de domeniu, fara buget de reclame"
+            }
+        }
+    ],
+    "experience": [
+        {
+            "role": {
+                "en": "PHP Developer",
+                "ro": "Programator PHP"
+            },
+            "company": "Olaru A. Stefan Petru PFA",
+            "start": "2023",
+            "end": null,
+            "highlights": {
+                "en": [
+                    "Design and develop web applications and e-commerce platforms with Dotkernel, Laravel, Symfony and CodeIgniter 4, applying OOP, SOLID principles and an MVC architecture for modular, testable and maintainable code.",
+                    "Integrate payment gateways and courier APIs, covering the full logistics and invoicing flow end to end.",
+                    "Optimize application speed and technical architecture, achieving top-tier performance scores.",
+                    "Built an automated catalog management system: PHP services that parse large CSV/XML feeds, populate hierarchical database structures (categories, brands) and re-export enriched feeds with synchronized unique identifiers, at up to 500 products per minute.",
+                    "Deliver technical SEO for affiliate platforms, generating 100% organic sales with no advertising budget.",
+                    "Develop reusable UI components with React (TypeScript) and Laravel Blade, including a custom high-performance admin dashboard.",
+                    "Design and optimize complex MySQL queries; working experience with NoSQL databases (Firebase, MongoDB).",
+                    "Earlier work: 20+ WordPress landing pages with theme customization and plugin integrations, and custom PHP web templates.",
+                    "Create visual assets in Canva (logos, affiliate banners, digital menus), keeping a consistent brand identity across platforms."
+                ],
+                "ro": [
+                    "Proiectez si dezvolt aplicatii web si platforme e-commerce cu Dotkernel, Laravel, Symfony si CodeIgniter 4, aplicand OOP, principiile SOLID si arhitectura MVC pentru cod modular, testabil si usor de intretinut.",
+                    "Integrez procesatori de plati si API-uri de curierat, acoperind complet fluxul de logistica si facturare.",
+                    "Optimizez viteza aplicatiilor si arhitectura tehnica, obtinand scoruri de performanta de top.",
+                    "Am construit un sistem automat de gestionare a cataloagelor: servicii PHP care proceseaza feed-uri CSV/XML de volum mare, populeaza structuri ierarhice in baza de date (categorii, branduri) si re-exporta feed-uri imbogatite cu identificatori unici sincronizati, cu o viteza de pana la 500 de produse pe minut.",
+                    "Implementez SEO tehnic pentru platforme de afiliere, generand 100% vanzari organice fara buget de publicitate.",
+                    "Dezvolt componente UI reutilizabile cu React (TypeScript) si Laravel Blade, inclusiv un panou de administrare personalizat, de inalta performanta.",
+                    "Proiectez si optimizez interogari MySQL complexe; experienta cu baze de date NoSQL (Firebase, MongoDB).",
+                    "Activitate anterioara: peste 20 de landing page-uri WordPress, cu personalizare de teme si integrare de plugin-uri, precum si template-uri web personalizate in PHP.",
+                    "Realizez materiale vizuale in Canva (logo-uri, bannere de afiliere, meniuri digitale), pastrand o identitate de brand unitara pe toate platformele."
+                ]
+            }
+        },
+        {
+            "role": {
+                "en": "Data Annotator",
+                "ro": "Data Annotator"
+            },
+            "company": "DataAnnotation",
+            "start": "2024-05",
+            "end": "2025-01",
+            "highlights": {
+                "en": [
+                    "Evaluated and validated AI chatbot responses on programming topics.",
+                    "Executed and analyzed code snippets to verify correctness, identifying bugs and performance issues."
+                ],
+                "ro": [
+                    "Evaluarea si validarea raspunsurilor unui chatbot AI pe teme de programare.",
+                    "Rularea si analiza fragmentelor de cod pentru verificarea corectitudinii, cu identificarea erorilor si a problemelor de performanta."
+                ]
+            }
+        }
+    ],
+    "education": [
+        {
+            "degree": {
+                "en": "Bachelor of Engineering, Information Technology",
+                "ro": "Inginer licentiat, Tehnologia Informatiei"
+            },
+            "school": {
+                "en": "University of Oradea",
+                "ro": "Universitatea din Oradea"
+            },
+            "start": "2020",
+            "end": "2024"
+        },
+        {
+            "degree": {
+                "en": "Automated Testing in JavaScript",
+                "ro": "Testare automata in JavaScript"
+            },
+            "school": {
+                "en": "EPAM Campus — remote course",
+                "ro": "EPAM Campus — curs online"
+            },
+            "start": "2024-05",
+            "end": "2024-08"
+        }
+    ],
+    "skills": {
+        "primary": [
+            "PHP",
+            "OOP",
+            "SOLID",
+            "MVC",
+            "Dotkernel",
+            "Laravel",
+            "Symfony",
+            "CodeIgniter 4",
+            "Mezzio",
+            "Laminas",
+            "Blade",
+            "Twig",
+            "MySQL",
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Inertia.js",
+            "Livewire",
+            "HTML",
+            "CSS / SCSS",
+            "Tailwind CSS",
+            "Bootstrap",
+            "Vite",
+            "Git",
+            "GitHub",
+            "GitLab",
+            "CI/CD"
+        ],
+        "secondary": [
+            "WordPress",
+            "Firebase",
+            "MongoDB",
+            "Stripe",
+            "Python",
+            "Flask",
+            "C#",
+            "ASP.NET Core MVC",
+            "Canva"
+        ],
+        "soft": [
+            {
+                "en": "Organized",
+                "ro": "Organizat"
+            },
+            {
+                "en": "Clear communication",
+                "ro": "Comunicare eficienta"
+            },
+            {
+                "en": "Punctual",
+                "ro": "Punctual"
+            },
+            {
+                "en": "Dedicated",
+                "ro": "Dedicat"
+            },
+            {
+                "en": "Quality-oriented",
+                "ro": "Orientat spre calitate"
+            }
+        ]
+    },
+    "projects": [
+        {
+            "name": "Faith MGMT",
+            "url": "https://faithmgmt.co.uk/",
+            "description": {
+                "en": "Personal project. Website for an international boutique talent management agency, live in production. Includes an admin panel for managing the agency's models, with a built-in image editor for positioning photos within their frame (drag, zoom in / zoom out).",
+                "ro": "Proiect personal. Site pentru o agentie internationala boutique de management al talentelor, live in productie. Include un panou de administrare pentru gestionarea modelelor agentiei, cu editor de imagini integrat pentru pozitionarea fotografiilor in caseta (mutare, zoom in / zoom out)."
+            },
+            "tech": [
+                "Laravel",
+                "Inertia.js",
+                "React",
+                "Tailwind CSS"
+            ]
+        },
+        {
+            "name": "Job24",
+            "url": "https://job24.ro/",
+            "status": "wip",
+            "description": {
+                "en": "Job and project marketplace for Romania, with dedicated accounts for candidates, companies and independent professionals (PFA), job and project listings, bilingual RO/EN interface and light/dark theme.",
+                "ro": "Platforma de joburi si proiecte pentru Romania, cu conturi dedicate pentru candidati, companii si profesionisti independenti (PFA), anunturi de joburi si proiecte, interfata bilingva RO/EN si tema light/dark."
+            },
+            "tech": [
+                "Laravel",
+                "Livewire",
+                "Tailwind CSS"
+            ]
+        },
+        {
+            "name": "optica.ro",
+            "url": "https://www.optica.ro/",
+            "description": {
+                "en": "Affiliate platform for eyewear (prescription glasses, sunglasses, lenses), redirecting visitors to partner stores. Automated product catalog import from partner feeds and performance optimization. Grew organic traffic to 6–7k monthly visits, reached DR 50+ and 200+ monthly affiliate clicks, with zero ad spend.",
+                "ro": "Platforma de afiliere pentru ochelari de vedere, ochelari de soare si lentile, care redirectioneaza vizitatorii catre magazinele partenere. Import automat al catalogului de produse din feed-urile partenerilor si optimizare de performanta. Am crescut traficul organic la 6–7k vizite lunare, cu DR 50+ si peste 200 de click-uri de afiliere lunare, fara niciun buget de publicitate."
+            },
+            "tech": [
+                "PHP",
+                "Affiliate",
+                "SEO"
+            ]
+        },
+        {
+            "name": "epachet.ro",
+            "url": "https://www.epachet.ro/",
+            "description": {
+                "en": "Custom PHP web templates.",
+                "ro": "Template-uri web personalizate in PHP."
+            },
+            "tech": [
+                "PHP"
+            ]
+        },
+        {
+            "name": "Plaza Events",
+            "url": "https://github.com/OStefan2001/Plaza-Events",
+            "description": {
+                "en": "Platform for discovering events, attractions and restaurants on an interactive map, with Firebase authentication, Stripe subscriptions and an analytics admin dashboard.",
+                "ro": "Platforma pentru descoperirea evenimentelor, atractiilor si restaurantelor pe o harta interactiva, cu autentificare Firebase, abonamente Stripe si panou de administrare cu statistici."
+            },
+            "tech": [
+                "React",
+                "TypeScript",
+                "Vite",
+                "Firebase",
+                "Stripe",
+                "Leaflet",
+                "Google Maps API"
+            ]
+        },
+        {
+            "name": "Personal Finance Tracker",
+            "url": "https://github.com/OStefan2001/FlaskProject",
+            "description": {
+                "en": "Full-stack application for tracking income, expenses and transactions, with authentication and visual reports.",
+                "ro": "Aplicatie full-stack pentru evidenta veniturilor, cheltuielilor si tranzactiilor, cu autentificare si rapoarte vizuale."
+            },
+            "tech": [
+                "Python",
+                "Flask",
+                "React",
+                "TypeScript",
+                "Chart.js"
+            ]
+        },
+        {
+            "name": "Image Generator",
+            "url": "https://github.com/OStefan2001/ImageGenerator",
+            "description": {
+                "en": "Web application that generates images from text prompts via the OpenAI API.",
+                "ro": "Aplicatie web care genereaza imagini pe baza descrierilor text, prin API-ul OpenAI."
+            },
+            "tech": [
+                "React",
+                "TypeScript",
+                "OpenAI API",
+                "Bootstrap"
+            ]
+        },
+        {
+            "name": "MoviesNET",
+            "url": "https://github.com/OStefan2001/MoviesNET",
+            "description": {
+                "en": "Movie catalog built with ASP.NET Core MVC and Entity Framework (models, migrations, CRUD).",
+                "ro": "Catalog de filme realizat cu ASP.NET Core MVC si Entity Framework (modele, migrari, operatii CRUD)."
+            },
+            "tech": [
+                "C#",
+                "ASP.NET Core MVC",
+                "Entity Framework"
+            ]
+        }
+    ],
+    "languages": [
+        {
+            "name": {
+                "en": "Romanian",
+                "ro": "Romana"
+            },
+            "level": {
+                "en": "native",
+                "ro": "nativ"
+            }
+        },
+        {
+            "name": {
+                "en": "English",
+                "ro": "Engleza"
+            },
+            "level": "B2"
+        }
+    ],
+    "githubAchievements": [
+        {
+            "name": "Quickdraw",
+            "image": "assets/achievements/quickdraw.png",
+            "description": {
+                "en": "Closed an issue or pull request within 5 minutes of opening",
+                "ro": "A inchis un issue sau pull request in mai putin de 5 minute de la deschidere"
+            }
+        },
+        {
+            "name": "Pull Shark",
+            "tier": "x2",
+            "image": "assets/achievements/pull-shark.png",
+            "description": {
+                "en": "Opened pull requests that have been merged",
+                "ro": "A deschis pull request-uri care au fost integrate (merged)"
+            }
+        },
+        {
+            "name": "YOLO",
+            "image": "assets/achievements/yolo.png",
+            "description": {
+                "en": "Merged a pull request without code review",
+                "ro": "A facut merge la un pull request fara code review"
+            }
+        },
+        {
+            "name": "Pair Extraordinaire",
+            "image": "assets/achievements/pair-extraordinaire.png",
+            "description": {
+                "en": "Coauthored commits on a merged pull request",
+                "ro": "Commit-uri in colaborare (co-author) intr-un pull request integrat"
+            }
+        }
+    ],
+    "labels": {
+        "en": {
+            "download": "Download PDF",
+            "profile": "Profile",
+            "experience": "Experience",
+            "education": "Education",
+            "skills": "Skills",
+            "projects": "Projects",
+            "languages": "Languages",
+            "github": "Latest GitHub activity",
+            "present": "Present",
+            "loading": "Loading…",
+            "ghPush": "Pushed to",
+            "ghCreateRepo": "Created repository",
+            "ghCreateBranch": "Created branch {ref} in",
+            "ghCreateTag": "Created tag {ref} in",
+            "ghPrOpened": "Opened a pull request in",
+            "ghPrMerged": "Merged a pull request in",
+            "ghPrClosed": "Closed a pull request in",
+            "ghIssue": "Opened an issue in",
+            "ghStar": "Starred",
+            "ghFork": "Forked",
+            "ghRelease": "Published a release in",
+            "ghPublic": "Made public",
+            "ghOther": "Activity in",
+            "ghEmpty": "No recent public activity.",
+            "ghError": "Could not load GitHub activity.",
+            "skillsPrimary": "Main",
+            "skillsSecondary": "Also worked with",
+            "skillsSoft": "Soft skills",
+            "ghOrgs": "Organizations",
+            "ghAchievements": "Achievements",
+            "wip": "Work in progress"
+        },
+        "ro": {
+            "download": "Descarca PDF",
+            "profile": "Profil",
+            "experience": "Experienta profesionala",
+            "education": "Educatie",
+            "skills": "Competente",
+            "projects": "Proiecte",
+            "languages": "Limbi straine",
+            "github": "Activitate recenta pe GitHub",
+            "present": "Prezent",
+            "loading": "Se incarca…",
+            "ghPush": "Push in",
+            "ghCreateRepo": "A creat repository-ul",
+            "ghCreateBranch": "A creat branch-ul {ref} in",
+            "ghCreateTag": "A creat tag-ul {ref} in",
+            "ghPrOpened": "A deschis un pull request in",
+            "ghPrMerged": "A facut merge la un pull request in",
+            "ghPrClosed": "A inchis un pull request in",
+            "ghIssue": "A deschis un issue in",
+            "ghStar": "A dat star la",
+            "ghFork": "A facut fork la",
+            "ghRelease": "A publicat un release in",
+            "ghPublic": "A facut public",
+            "ghOther": "Activitate in",
+            "ghEmpty": "Nicio activitate publica recenta.",
+            "ghError": "Activitatea de pe GitHub nu a putut fi incarcata.",
+            "skillsPrimary": "Principale",
+            "skillsSecondary": "Secundare",
+            "skillsSoft": "Competente personale",
+            "ghOrgs": "Organizatii",
+            "ghAchievements": "Realizari GitHub",
+            "wip": "In lucru"
+        }
+    }
+}

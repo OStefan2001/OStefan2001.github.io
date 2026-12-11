@@ -2,9 +2,95 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Olaru Stefan CV</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Olaru Stefan — CV</title>
+    <meta name="description" content="Olaru Stefan — PHP Developer — Curriculum Vitae">
+    <meta name="theme-color" content="#f6f8fc">
+    <script>try { if (localStorage.getItem('cv-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) { }</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+<nav class="toolbar">
+    <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en">EN</button>
+        <button type="button" data-set-lang="ro">RO</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Light / dark"></button>
+    <button type="button" class="print-btn" onclick="window.print()" data-label="download">Download PDF</button>
+</nav>
+
+<div class="page">
+
+    <header class="hero">
+        <div class="hero-main">
+            <div class="avatar" id="cv-initials" aria-hidden="true"></div>
+            <div class="hero-text">
+                <h1 id="cv-name"></h1>
+                <p class="role" id="cv-title"></p>
+            </div>
+        </div>
+        <p class="summary" id="section-profile"><span id="cv-summary"></span></p>
+        <ul class="contact" id="cv-contact"></ul>
+        <ul class="stats" id="cv-highlights"></ul>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <section class="card" id="section-skills">
+                <h2 data-label="skills"></h2>
+                <div id="cv-skills"></div>
+            </section>
+
+            <section class="card" id="section-languages">
+                <h2 data-label="languages"></h2>
+                <ul class="langs" id="cv-languages"></ul>
+            </section>
+
+            <section class="card" id="section-education">
+                <h2 data-label="education"></h2>
+                <div id="cv-education"></div>
+            </section>
+        </aside>
+
+        <main class="content">
+            <section class="card" id="section-experience">
+                <h2 data-label="experience"></h2>
+                <div class="timeline" id="cv-experience"></div>
+            </section>
+
+            <section class="card gh-activity" id="section-github">
+                <h2 data-label="github"></h2>
+                <ul id="gh-list" class="gh-list"></ul>
+                <div class="gh-extra">
+                    <div class="gh-block" id="gh-orgs-block" hidden>
+                        <h4 data-label="ghOrgs"></h4>
+                        <ul class="gh-orgs" id="gh-orgs"></ul>
+                    </div>
+                    <div class="gh-block" id="gh-achievements-block">
+                        <h4 data-label="ghAchievements"></h4>
+                        <ul class="gh-achievements" id="gh-achievements"></ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-projects">
+                <h2 class="section-title" data-label="projects"></h2>
+                <div class="projects" id="cv-projects"></div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <footer class="footer" id="cv-footer"></footer>
+
+</div>
+
+<script src="js/main.js"></script>
 </body>
 </html>
